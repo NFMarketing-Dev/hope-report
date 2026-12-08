@@ -54,7 +54,7 @@ const MONTHS = {
         'Google Ads brought <strong>7 conversions</strong>: 6 quiz completions and 1 interest form',
       ],
       watch: [
-        'Search clicks cost more: <strong>$6.58</strong> on average, up from $3.74 in October',
+        'Search clicks cost more (<strong>$9.49</strong>, up from $5.63), and ads showed for 26% of searches, down from 42%',
         'Form leads can\'t be traced to their source yet, because <strong>the form runs on Orchid\'s site</strong>',
       ],
       nextFocus: [
@@ -85,7 +85,7 @@ const MONTHS = {
       kpiNote: 'Facebook now reports "viewers" in place of reach. Instagram reach and link clicks fell because October included paid ads that sent extra traffic; November\'s posts were almost all organic.',
       extras: [
         { label: 'Feed Posts',       value: '25',      sub: '12 on Instagram and 13 on Facebook, plus stories' },
-        { label: 'Boosted Post',     value: '$36.48',  sub: 'Green Bay Get Together boost, Nov 13 to 17: 2,839 views' },
+        { label: 'Boosted Post',     value: '$36.48',  sub: 'Hope boosted the Green Bay Get Together post, Nov 13 to 17: 2,839 views' },
         { label: 'Video Watch Time', value: '7 min',   sub: 'Facebook only. No new videos went out in November' },
         { label: 'Facebook Views Without Ads', value: '8,058', sub: 'Up 139% from October' },
       ],
@@ -110,7 +110,7 @@ const MONTHS = {
         '<strong>Real family moments won on both platforms.</strong> The transfer day post was the top unpaid post on Facebook (2,569 views, 16 clicks to the blog) and on Instagram. The birth announcement was next on Facebook.',
         '<strong>Quiz and myth posts drive clicks.</strong> The quiz post reached 831 Facebook views and sent 8 people to the quiz. The myth or fact carousel was the #2 post on Instagram.',
         '<strong>Carousels beat single photos on Instagram</strong> by about 2.5 times: 253 views on average for the two carousels, 103 for the single photos.',
-        '<strong>Holiday and national-day posts came last</strong> on both platforms (57 to 113 views). These are fine for staying present, but they don\'t grow reach.',
+        '<strong>Holiday and national-day posts keep Hope present on the days people are paying attention.</strong> They reach fewer new people than story posts, so they work best alongside family moments and quiz content.',
       ],
       themesNote: 'Average views per post by theme, not counting the boosted post. Most themes had only 1 to 3 posts this month, so read these as early signals.',
       seo: [
@@ -142,38 +142,27 @@ const MONTHS = {
         { name: 'Direct',         c: 690, p: 463 },
         { name: 'Organic Search', c: 405, p: 433 },
         { name: 'Paid Search',    c: 206, p: 168 },
-        { name: 'Display',        c: 91,  p: 136 },
         { name: 'Organic Social', c: 77,  p: 59 },
         { name: 'Referral',       c: 46,  p: 27 },
         { name: 'AI Assistants',  c: 24,  p: 13 },
         { name: 'Paid Social',    c: 0,   p: 125 },
-        { name: 'Other',          c: 16,  p: 8 },
+        { name: 'Other',          c: 107, p: 144 },
       ],
       channelsNote: 'October figures cover October 2 to 31. Paid Social dropped to 0 because the October ads did not run in November.',
       trackingNote: '<strong>Why so many visits say "Direct":</strong> the application form runs on Orchid\'s website, not hopesurrogacy.com. When someone opens the form, Google Analytics counts it as a brand new visit with no source, so it lands in "Direct." That also hides where form leads came from. We are setting up tracking that connects the two sites so form leads keep their real source.',
     },
 
     // ---------------- GOOGLE ADS ----------------
-    channels: {
-      title: 'Where the Ad Budget Went',
-      subtitle: 'Google search results vs. ads on other websites',
-      leadLabel: 'Conversions',
-      items: [
-        { name: 'Google Search',        spend: 1783.40, leads: 7, desc: '188 clicks at an 8.8% click rate. All 7 conversions came from here.' },
-        { name: 'Other Websites (Display)', spend: 178.48, leads: 0, desc: '110 clicks and 27,792 of the 29,936 times the ads showed. No conversions.' },
-      ],
-      note: 'Google reports the two together. We split them using the search terms report, which only covers Google search.',
-    },
     kpiTitle: 'Google Ads',
-    kpiFootnote: 'The state campaigns launched October 12, so November is their first full month. Spend, clicks and conversions are not compared with October\'s partial month. Click rate, cost per click and impression share are.',
+    kpiFootnote: 'The state campaigns launched October 12, so November is their first full month. Spend, clicks and conversions are not compared with October\'s partial month (from the 12th). Click rate, cost per click and impression share are. Demographic targeting was added in mid to late November, so December will be the first full month with it.',
     kpis: {
-      spend:       { current: 1961.88, prior: null, noPrior: 'Not compared (first full month)',  format: 'currency', label: 'Total Spend',  direction: 'neutral' },
-      impressions: { current: 298,     prior: null, noPrior: 'Not compared (first full month)',  format: 'number',   label: 'Clicks',       direction: 'up' },
-      ctr:         { current: 1.00,    prior: 1.15,  format: 'percent',  label: 'CTR',          direction: 'up' },
-      cpc:         { current: 6.58,    prior: 3.74,  format: 'currency', label: 'Avg. CPC',     direction: 'down' },
-      conversions: { current: 7,       prior: null, noPrior: 'Not compared (first full month)',  format: 'number',   label: 'Conversions',  direction: 'up' },
-      cvr:         { current: 25.72,   prior: 42.23, format: 'percent',  label: 'Showed for (Impression Share)', direction: 'up' },
-      costPerConv: { current: 280.27,  prior: null, noPrior: 'Not compared (first full month)',  format: 'currency', label: 'Cost per Conversion', direction: 'down' },
+      spend:       { current: 1783.41, prior: null,  noPrior: 'Not compared (first full month)', format: 'currency', label: 'Total Spend',  direction: 'neutral' },
+      impressions: { current: 188,     prior: null,  noPrior: 'Not compared (first full month)', format: 'number',   label: 'Clicks',       direction: 'up' },
+      ctr:         { current: 8.77,    prior: 7.85, format: 'percent',  label: 'CTR',          direction: 'up' },
+      cpc:         { current: 9.49,    prior: 5.63, format: 'currency', label: 'Avg. CPC',     direction: 'down' },
+      conversions: { current: 7,       prior: null,  noPrior: 'Not compared (first full month)', format: 'number',   label: 'Conversions',  direction: 'up' },
+      cvr:         { current: 25.79,   prior: 42.26, format: 'percent',  label: 'Showed for (Impression Share)', direction: 'up' },
+      costPerConv: { current: 254.77,  prior: null,  noPrior: 'Not compared (first full month)', format: 'currency', label: 'Cost per Conversion', direction: 'down' },
     },
     netResult: { value: '7 conversions', sub: '6 quiz completions, 1 interest form', note: 'Quiz completions need an email address, so each one is a contact Hope can follow up with.' },
 
@@ -189,28 +178,28 @@ const MONTHS = {
 
     campaigns: [
       { name: 'Wisconsin', status: 'Running',  budget: '32.00',
-        impressions: { c: 11031, p: null }, clicks: { c: 106, p: null }, ctr: { c: 0.96, p: null }, cpc: { c: 7.23, p: null },
-        cost: { c: 765.99, p: null }, conv: { c: 3, p: null }, cpa: { c: 255.33, p: null }, cvr: { c: 2.83, p: null } },
+        impressions: { c: 629, p: null }, clicks: { c: 62, p: null }, ctr: { c: 9.86, p: 9.01 }, cpc: { c: 11.48, p: 4.69 },
+        cost: { c: 711.94, p: null }, conv: { c: 3, p: null }, cpa: { c: 237.31, p: null }, cvr: { c: 4.84, p: null } },
       { name: 'Minnesota', status: 'Running',  budget: '16.50',
-        impressions: { c: 9897, p: null },  clicks: { c: 87, p: null },  ctr: { c: 0.88, p: null }, cpc: { c: 5.86, p: null },
-        cost: { c: 509.84, p: null }, conv: { c: 1, p: null }, cpa: { c: 509.84, p: null }, cvr: { c: 1.15, p: null } },
+        impressions: { c: 655, p: null }, clicks: { c: 58, p: null }, ctr: { c: 8.85, p: 9.14 }, cpc: { c: 7.85, p: 5.6 },
+        cost: { c: 455.37, p: null }, conv: { c: 1, p: null }, cpa: { c: 455.37, p: null }, cvr: { c: 1.72, p: null } },
       { name: 'Illinois',  status: 'Running',  budget: '16.50',
-        impressions: { c: 7644, p: null },  clicks: { c: 78, p: null },  ctr: { c: 1.02, p: null }, cpc: { c: 6.10, p: null },
-        cost: { c: 475.52, p: null }, conv: { c: 1, p: null }, cpa: { c: 475.52, p: null }, cvr: { c: 1.28, p: null } },
-      { name: 'Michigan',  status: 'Stopped mid-month (end date reached)', budget: '16.50',
-        impressions: { c: 1364, p: null },  clicks: { c: 27, p: null },  ctr: { c: 1.98, p: null }, cpc: { c: 7.80, p: null },
-        cost: { c: 210.54, p: null }, conv: { c: 2, p: null }, cpa: { c: 105.27, p: null }, cvr: { c: 7.41, p: null } },
+        impressions: { c: 686, p: null }, clicks: { c: 45, p: null }, ctr: { c: 6.56, p: 7.64 }, cpc: { c: 9.15, p: 6.19 },
+        cost: { c: 411.77, p: null }, conv: { c: 1, p: null }, cpa: { c: 411.77, p: null }, cvr: { c: 2.22, p: null } },
+      { name: 'Michigan',  status: 'Paused mid-month, as planned with Hope', budget: '16.50',
+        impressions: { c: 174, p: null }, clicks: { c: 23, p: null }, ctr: { c: 13.22, p: 5.82 }, cpc: { c: 8.88, p: 6.68 },
+        cost: { c: 204.33, p: null }, conv: { c: 2, p: null }, cpa: { c: 102.17, p: null }, cvr: { c: 8.70, p: null } },
     ],
 
     isByCampaign: [
-      { name: 'Wisconsin', is: { c: '32.49%', p: null }, lostRank: { c: 55.63, p: null }, lostBudget: { c: 11.88, p: null }, bottleneck: 'rank',
-        insight: 'The strongest state: 3 conversions, and budget was rarely the limit.' },
-      { name: 'Minnesota', is: { c: '27.84%', p: null }, lostRank: { c: 53.28, p: null }, lostBudget: { c: 18.88, p: null }, bottleneck: 'rank',
-        insight: 'Lots of ad views but only 1 conversion, at $510.' },
-      { name: 'Illinois',  is: { c: '22.16%', p: null }, lostRank: { c: 53.47, p: null }, lostBudget: { c: 24.37, p: null }, bottleneck: 'rank',
-        insight: 'Missed about a quarter of searches to budget and half to ad rank.' },
-      { name: 'Michigan',  is: { c: '19.66%', p: null }, lostRank: { c: 30.76, p: null }, lostBudget: { c: 49.58, p: null }, bottleneck: 'budget',
-        insight: 'Ran out of budget on half its searches before it stopped, yet had the lowest cost per conversion at $105.' },
+      { name: 'Wisconsin', is: { c: '32.49%', p: '54.82%' }, lostRank: { c: 55.63, p: 40.68 }, lostBudget: { c: 11.88, p: 4.51 }, bottleneck: 'rank',
+        insight: 'The strongest state with 3 conversions. It showed for 32% of searches, down from 55%, mostly missed on ad rank.' },
+      { name: 'Minnesota', is: { c: '27.84%', p: '46.03%' }, lostRank: { c: 53.28, p: 53.43 }, lostBudget: { c: 18.88, p: 0.54 }, bottleneck: 'rank',
+        insight: '58 clicks but only 1 conversion, at $455. Budget started limiting it this month.' },
+      { name: 'Illinois',  is: { c: '22.16%', p: '36.93%' }, lostRank: { c: 53.47, p: 53.76 }, lostBudget: { c: 24.37, p: 9.31 }, bottleneck: 'rank',
+        insight: 'Missed about a quarter of searches to budget, up from 9% in October.' },
+      { name: 'Michigan',  is: { c: '19.66%', p: '36.17%' }, lostRank: { c: 30.76, p: 50.86 }, lostBudget: { c: 49.58, p: 12.97 }, bottleneck: 'budget',
+        insight: 'Ran out of budget on half its searches before the planned pause, yet had the lowest cost per conversion at $102.' },
     ],
 
     competitiveNote: 'Hope showed for 26% of the searches it was eligible for, down from 42% in October. Circle Surrogacy appeared in 46% of the same searches and ranked above Hope 55% of the time.',
@@ -237,43 +226,44 @@ const MONTHS = {
       { term: 'age limit to be a surrogate',                  campaign: 'Wisconsin', impr: 4,  clicks: 1, cost: 19.29, conv: 0 },
       { term: 'can i become a surrogate',                     campaign: 'Minnesota', impr: 2,  clicks: 1, cost: 19.04, conv: 0 },
     ],
-    hiddenTermsNote: 'Google hides some low-volume searches for privacy. In November those hidden searches made up $1,064 of the $1,783 spent on search, and 6 of the 7 conversions.',
+    hiddenTermsNote: 'Google hides some low-volume searches for privacy. In November those hidden searches made up $1,064 of the spend and 6 of the 7 conversions.',
     searchNoteTitle: 'Search quality',
     negativesNote: 'The searches are on target: nearly all are people asking about becoming a surrogate or whether they qualify (age, health history, pay). The issue is price, not relevance. Some single clicks cost $40 to $63.',
 
     topHeadlines: [
-      { text: 'Thinking About Surrogacy?',      campaign: 'All states', impr: 9383, clicks: 32, ctr: 0.34, conv: 0,   cpa: 0 },
-      { text: 'Work Directly With Our Team',    campaign: 'All states', impr: 7159, clicks: 38, ctr: 0.53, conv: 0,   cpa: 0 },
-      { text: 'What Disqualifies a Surrogate?', campaign: 'All states', impr: 6427, clicks: 97, ctr: 1.51, conv: 6.5, cpa: 132.51 },
-      { text: 'Test What You Know',             campaign: 'All states', impr: 5874, clicks: 19, ctr: 0.32, conv: 0,   cpa: 0 },
-      { text: 'Surrogacy Myth Buster Quiz',     campaign: 'All states', impr: 4339, clicks: 22, ctr: 0.51, conv: 0,   cpa: 0 },
-      { text: 'Surrogacy Questions, Answered',  campaign: 'All states', impr: 3273, clicks: 17, ctr: 0.52, conv: 0,   cpa: 0 },
-      { text: 'Give the Gift of Family',        campaign: 'All states', impr: 2251, clicks: 11, ctr: 0.49, conv: 0,   cpa: 0 },
-      { text: 'Take Our Free Quiz',             campaign: 'All states', impr: 2013, clicks: 13, ctr: 0.65, conv: 2,   cpa: 18.74 },
-      { text: 'Know Your Surrogacy Facts',      campaign: 'All states', impr: 1956, clicks: 6,  ctr: 0.31, conv: 0,   cpa: 0 },
-      { text: 'Only 5 Questions',               campaign: 'All states', impr: 1378, clicks: 44, ctr: 3.19, conv: 3,   cpa: 100.07 },
-      { text: 'Common Surrogacy Myths',         campaign: 'All states', impr: 1362, clicks: 12, ctr: 0.88, conv: 1,   cpa: 57.86 },
-      { text: 'From Hope Surrogacy',            campaign: 'All states', impr: 1351, clicks: 3,  ctr: 0.22, conv: 0,   cpa: 0 },
+      { text: 'What Disqualifies a Surrogate?', campaign: 'All states', clicks: 97, conv: 6.5, cpa: 132.51 },
+      { text: 'Only 5 Questions',               campaign: 'All states', clicks: 44, conv: 3,   cpa: 100.07 },
+      { text: 'Take Our Free Quiz',             campaign: 'All states', clicks: 13, conv: 2,   cpa: 18.73 },
+      { text: 'Common Surrogacy Myths',         campaign: 'All states', clicks: 12, conv: 1,   cpa: 57.86 },
+      { text: 'Surrogate Age & BMI Questions',  campaign: 'All states', clicks: 28, conv: 0.5, cpa: 557.94 },
+      { text: 'How Surrogate Pay Works',        campaign: 'All states', clicks: 14, conv: 0.5, cpa: 81.46 },
+      { text: 'Surrogate Pay in Wisconsin',     campaign: 'Wisconsin',  clicks: 10, conv: 0.5, cpa: 63.58 },
+      { text: 'Work Directly With Our Team',    campaign: 'All states', clicks: 38, conv: 0,   cpa: 0 },
+      { text: 'Thinking About Surrogacy?',      campaign: 'All states', clicks: 32, conv: 0,   cpa: 0 },
+      { text: 'Boutique Surrogacy Agency',      campaign: 'All states', clicks: 31, conv: 0,   cpa: 0 },
+      { text: 'Surrogacy Myth Buster Quiz',     campaign: 'All states', clicks: 22, conv: 0,   cpa: 0 },
+      { text: 'Test What You Know',             campaign: 'All states', clicks: 19, conv: 0,   cpa: 0 },
     ],
     topDescriptions: [
-      { text: "There's a lot of misinformation about surrogacy. Test what you know in a few quick taps.",   campaign: 'All states', impr: 7611, ctr: 1.13, conv: 5,   cpa: 114.42 },
-      { text: 'Think you know who can be a surrogate? Take our 5-question true or false quiz to find out.', campaign: 'All states', impr: 4257, ctr: 1.83, conv: 3.5, cpa: 191.76 },
-      { text: 'Age, insurance, pay and more. Enter your email at the end to see the answers.',              campaign: 'All states', impr: 3340, ctr: 0.72, conv: 2,   cpa: 54.51 },
-      { text: "Just looking for a little information? Take the first step and we'll be in touch!",          campaign: 'All states', impr: 2897, ctr: 1.21, conv: 0,   cpa: 0 },
-      { text: 'Curious about being a surrogate in Minnesota? Start with our Surrogacy Myth Buster quiz.',  campaign: 'Minnesota',  impr: 2466, ctr: 0.28, conv: 0,   cpa: 0 },
-      { text: 'Curious about being a surrogate in Wisconsin? Start with our Surrogacy Myth Buster quiz.',  campaign: 'Wisconsin',  impr: 1508, ctr: 0.33, conv: 0,   cpa: 0 },
+      { text: "There's a lot of misinformation about surrogacy. Test what you know in a few quick taps.",   campaign: 'All states', clicks: 86, conv: 5,   cpa: 114.42 },
+      { text: 'Think you know who can be a surrogate? Take our 5-question true or false quiz to find out.', campaign: 'All states', clicks: 78, conv: 3.5, cpa: 191.76 },
+      { text: 'Our surrogates are mothers who love children and being pregnant and want to help others.',   campaign: 'All states', clicks: 37, conv: 2.5, cpa: 149.86 },
+      { text: 'Age, insurance, pay and more. Enter your email at the end to see the answers.',              campaign: 'All states', clicks: 24, conv: 2,   cpa: 54.50 },
+      { text: 'Wondering what surrogates make in Wisconsin? See how compensation works, then reach out.',  campaign: 'Wisconsin',  clicks: 10, conv: 0.5, cpa: 63.58 },
+      { text: "Just looking for a little information? Take the first step and we'll be in touch!",         campaign: 'All states', clicks: 35, conv: 0,   cpa: 0 },
     ],
-    adCopyNote: 'Quiz messaging did the work. "What Disqualifies a Surrogate?" and "Only 5 Questions" were in the ads behind most conversions. Ad views here include the Display placements, which is why some click rates look low.',
+    adCopyNote: 'Quiz messaging did the work. "What Disqualifies a Surrogate?" and "Only 5 Questions" were in the ads behind most conversions.',
 
     plan: {
       label: 'December Plan',
       changed: [
         'Kept the <strong>Tuesday and Thursday</strong> posting schedule on Facebook and Instagram, built around transfer day, quiz, myth and Hope Works stories.',
+        'Paused the <strong>Michigan</strong> campaign mid-month, as planned together.',
+        'Added <strong>demographic targeting</strong> to the Google Ads campaigns in mid to late November, based on Denise\'s feedback.',
         'Found why form leads show up as "Direct" in Google Analytics: <strong>the form runs on Orchid\'s site</strong>, which Analytics treats as a separate visit.',
       ],
       next: [
         '<strong>Set up cross-domain tracking</strong> between hopesurrogacy.com and the Orchid form, so form leads keep their real source and count in Google Ads.',
-        '<strong>Turn off Display placements</strong> in the state campaigns and keep the budget on Google search, where all 7 conversions came from.',
         '<strong>Post more of what worked:</strong> real family moments, carousels on Instagram, and short video.',
         '<strong>Open captions with the questions people search</strong>, taken straight from the ad search terms.',
       ],
@@ -962,7 +952,7 @@ export default function Dashboard() {
 
         {/* ============ CAMPAIGN PERFORMANCE ============ */}
         <section>
-          <SectionHeader icon={Target} eyebrow={`${N("campaigns")} / Campaigns`} title="Campaign Performance by State" subtitle="First full month, so there are no month-over-month changes yet" />
+          <SectionHeader icon={Target} eyebrow={`${N("campaigns")} / Campaigns`} title="Campaign Performance by State" subtitle="Small numbers show the change in click rate and cost per click vs. October. October started on the 12th, so totals are not compared" />
           <div className="bg-white border border-[#e5e1d6] overflow-hidden">
             <table className="w-full text-sm">
               <thead className="bg-[#0f1d2a] text-white">
@@ -1042,9 +1032,9 @@ export default function Dashboard() {
                     <div className="flex items-center justify-center text-[10px] font-bold text-white" style={{ width: `${budgetW}%`, backgroundColor: BB.orange }}>{budgetW > 12 ? `${lostBudget.toFixed(0)}%` : ''}</div>
                   </div>
                   <div className="grid grid-cols-3 gap-2 text-xs mb-4">
-                    <div><div className="flex items-center gap-1.5 mb-1"><div className="w-2 h-2 rounded-sm" style={{ backgroundColor: BB.green }} /><span className="text-[#6b7280] uppercase tracking-wider text-[9px] font-semibold">Showed</span></div><div className="font-bold text-[#0f1d2a] tabular-nums">{c.is.c}</div></div>
-                    <div><div className="flex items-center gap-1.5 mb-1"><div className="w-2 h-2 rounded-sm" style={{ backgroundColor: BB.blue }} /><span className="text-[#6b7280] uppercase tracking-wider text-[9px] font-semibold">Missed: Rank</span></div><div className="font-bold text-[#0f1d2a] tabular-nums">{lostRank.toFixed(1)}%{hasPrior && <span className="ml-1.5 text-[10px] font-semibold" style={{ color: rankChange < 0 ? BB.green : BB.orange }}>{rankChange >= 0 ? '+' : ''}{rankChange.toFixed(1)}pp</span>}</div></div>
-                    <div><div className="flex items-center gap-1.5 mb-1"><div className="w-2 h-2 rounded-sm" style={{ backgroundColor: BB.orange }} /><span className="text-[#6b7280] uppercase tracking-wider text-[9px] font-semibold">Missed: Budget</span></div><div className="font-bold text-[#0f1d2a] tabular-nums">{lostBudget.toFixed(1)}%{hasPrior && <span className="ml-1.5 text-[10px] font-semibold" style={{ color: budgetChange < 0 ? BB.green : BB.orange }}>{budgetChange >= 0 ? '+' : ''}{budgetChange.toFixed(1)}pp</span>}</div></div>
+                    <div><div className="flex items-center gap-1.5 mb-1"><div className="w-2 h-2 rounded-sm" style={{ backgroundColor: BB.green }} /><span className="text-[#6b7280] uppercase tracking-wider text-[9px] font-semibold">Showed</span></div><div className="font-bold text-[#0f1d2a] tabular-nums">{c.is.c}{c.is.p && <span className="ml-1.5 text-[10px] font-semibold text-[#6b7280]">was {c.is.p}</span>}</div></div>
+                    <div><div className="flex items-center gap-1.5 mb-1"><div className="w-2 h-2 rounded-sm" style={{ backgroundColor: BB.blue }} /><span className="text-[#6b7280] uppercase tracking-wider text-[9px] font-semibold">Missed: Rank</span></div><div className="font-bold text-[#0f1d2a] tabular-nums">{lostRank.toFixed(1)}%{hasPrior && <span className="ml-1.5 text-[10px] font-semibold" style={{ color: rankChange < 0 ? BB.green : BB.orange }}>{rankChange >= 0 ? '+' : ''}{rankChange.toFixed(1)} pts</span>}</div></div>
+                    <div><div className="flex items-center gap-1.5 mb-1"><div className="w-2 h-2 rounded-sm" style={{ backgroundColor: BB.orange }} /><span className="text-[#6b7280] uppercase tracking-wider text-[9px] font-semibold">Missed: Budget</span></div><div className="font-bold text-[#0f1d2a] tabular-nums">{lostBudget.toFixed(1)}%{hasPrior && <span className="ml-1.5 text-[10px] font-semibold" style={{ color: budgetChange < 0 ? BB.green : BB.orange }}>{budgetChange >= 0 ? '+' : ''}{budgetChange.toFixed(1)} pts</span>}</div></div>
                   </div>
                   <div className="text-xs text-[#0f1d2a] leading-relaxed bg-[#faf8f3] p-3 border-l-2" style={{ borderColor: bottleneckColor }}>{c.insight}</div>
                 </div>
@@ -1091,8 +1081,8 @@ export default function Dashboard() {
 
         {/* ============ TOP HEADLINES ============ */}
         <section>
-          <SectionHeader icon={Megaphone} eyebrow={`${N("headlines")} / Ad Copy`} title="Top Headlines" subtitle={M.topHeadlines.some(h => h.conv !== undefined) ? "The headlines shown most often. These run in all four state campaigns" : "The headlines shown most often, with the campaign each one runs in. This export reports clicks, not leads, per headline"} />
-          {M.topHeadlines.some(h => h.conv !== undefined) && <Note><strong>These lead counts overlap.</strong> Each ad shows 2 or 3 headlines at once, so when an ad brings in a conversion, every headline in it gets credit. Don't add them up; use them to compare headlines. Half numbers (like 6.5) happen when Google splits credit for one conversion across more than one ad click.</Note>}
+          <SectionHeader icon={Megaphone} eyebrow={`${N("headlines")} / Ad Copy`} title="Top Headlines" subtitle={M.topHeadlines.some(h => h.conv !== undefined) ? "The headlines behind the most conversions. Most run in all four state campaigns" : "The headlines shown most often, with the campaign each one runs in. This export reports clicks, not leads, per headline"} />
+          {M.topHeadlines.some(h => h.conv !== undefined) && <Note><strong>These conversion counts overlap.</strong> Each ad shows 2 or 3 headlines at once, so when an ad brings in a conversion, every headline in it gets credit. Don't add them up; use them to compare headlines. Half numbers (like 6.5) happen when Google splits credit for one conversion across more than one ad click.</Note>}
           {M.adCopyNote && <p className="text-sm text-[#0f1d2a] mb-4 leading-relaxed">{M.adCopyNote}</p>}
           <div className="bg-white border border-[#e5e1d6] overflow-hidden">
             <table className="w-full text-sm">
@@ -1101,7 +1091,7 @@ export default function Dashboard() {
                   <th className="text-left px-5 py-3 font-semibold text-[11px] uppercase tracking-wider w-12">#</th>
                   <th className="text-left px-3 py-3 font-semibold text-[11px] uppercase tracking-wider">Headline</th>
                   {M.topHeadlines.some(h => h.campaign) && <th className="text-left px-3 py-3 font-semibold text-[11px] uppercase tracking-wider">Campaign</th>}
-                  {(M.topHeadlines.some(h => h.conv !== undefined) ? ['Ads Shown','Clicks','Click Rate','Conversions Credited','Cost / Conv.'] : ['Ads Shown','Clicks','Click Rate']).map(h => <th key={h} className="text-right px-3 py-3 font-semibold text-[11px] uppercase tracking-wider">{h}</th>)}
+                  {(M.topHeadlines.some(h => h.conv !== undefined) ? (M.topHeadlines[0].impr === undefined ? ['Clicks','Conversions Credited','Cost / Conv.'] : ['Ads Shown','Clicks','Click Rate','Conversions Credited','Cost / Conv.']) : ['Ads Shown','Clicks','Click Rate']).map(h => <th key={h} className="text-right px-3 py-3 font-semibold text-[11px] uppercase tracking-wider">{h}</th>)}
                 </tr>
               </thead>
               <tbody>
@@ -1110,9 +1100,9 @@ export default function Dashboard() {
                     <td className="px-5 py-3 text-[#6b7280] tabular-nums text-xs">{String(i + 1).padStart(2, '0')}</td>
                     <td className="px-3 py-3 font-medium text-[#0f1d2a]">{h.text}</td>
                     {M.topHeadlines.some(x => x.campaign) && <td className="px-3 py-3"><CampaignTag name={h.campaign} /></td>}
-                    <td className="text-right px-3 py-3 tabular-nums">{fmt.number(h.impr)}</td>
+                    {h.impr !== undefined && <td className="text-right px-3 py-3 tabular-nums">{fmt.number(h.impr)}</td>}
                     <td className="text-right px-3 py-3 tabular-nums">{h.clicks}</td>
-                    <td className="text-right px-3 py-3 tabular-nums">{fmt.percent(h.ctr)}</td>
+                    {h.ctr !== undefined && <td className="text-right px-3 py-3 tabular-nums">{fmt.percent(h.ctr)}</td>}
                     {h.conv !== undefined && <>
                     <td className="text-right px-3 py-3 tabular-nums">{h.conv > 0 ? <span className="inline-block px-2 py-0.5 bg-[#75B642] text-white rounded text-xs font-semibold">{h.conv}</span> : <span className="text-[#6b7280]">—</span>}</td>
                     <td className="text-right px-3 py-3 tabular-nums">{h.cpa > 0 ? fmt.currency(h.cpa) : <span className="text-[#6b7280]">—</span>}</td>
@@ -1126,14 +1116,14 @@ export default function Dashboard() {
 
         {/* ============ TOP DESCRIPTIONS ============ */}
         <section>
-          <SectionHeader icon={Megaphone} eyebrow={`${N("descriptions")} / Ad Copy`} title="Top Descriptions" subtitle={M.topDescriptions.some(d => d.conv !== undefined) ? "The descriptions shown most often. Conversion counts overlap the same way headline counts do" : "The descriptions shown most often, with the campaign each one runs in"} />
+          <SectionHeader icon={Megaphone} eyebrow={`${N("descriptions")} / Ad Copy`} title="Top Descriptions" subtitle={M.topDescriptions.some(d => d.conv !== undefined) ? "The descriptions behind the most conversions. These counts overlap the same way headline counts do" : "The descriptions shown most often, with the campaign each one runs in"} />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {M.topDescriptions.map((d, i) => (
               <div key={i} className="bg-white border border-[#e5e1d6] p-5 hover:border-[#1796AE] transition-colors">
                 <div className="flex items-start justify-between gap-3 mb-3"><div className="text-[#0f1d2a] leading-relaxed text-sm flex-1">"{d.text}"</div><div className="flex flex-col items-end gap-1"><div className="text-[10px] uppercase tracking-wider text-[#6b7280] font-semibold tabular-nums">#{String(i + 1).padStart(2, '0')}</div><CampaignTag name={d.campaign} /></div></div>
                 <div className="grid grid-cols-4 gap-2 pt-3 border-t border-[#f0ece1]">
-                  <div><div className="text-[9px] uppercase tracking-wider text-[#6b7280] font-semibold">Ads Shown</div><div className="text-sm font-bold text-[#0f1d2a] tabular-nums">{fmt.number(d.impr)}</div></div>
-                  <div><div className="text-[9px] uppercase tracking-wider text-[#6b7280] font-semibold">Click Rate</div><div className="text-sm font-bold text-[#0f1d2a] tabular-nums">{fmt.percent(d.ctr)}</div></div>
+                  {d.impr !== undefined ? <div><div className="text-[9px] uppercase tracking-wider text-[#6b7280] font-semibold">Ads Shown</div><div className="text-sm font-bold text-[#0f1d2a] tabular-nums">{fmt.number(d.impr)}</div></div> : <div><div className="text-[9px] uppercase tracking-wider text-[#6b7280] font-semibold">Clicks</div><div className="text-sm font-bold text-[#0f1d2a] tabular-nums">{d.clicks}</div></div>}
+                  {d.ctr !== undefined && <div><div className="text-[9px] uppercase tracking-wider text-[#6b7280] font-semibold">Click Rate</div><div className="text-sm font-bold text-[#0f1d2a] tabular-nums">{fmt.percent(d.ctr)}</div></div>}
                   {d.conv !== undefined ? <>
                   <div><div className="text-[9px] uppercase tracking-wider text-[#6b7280] font-semibold">Conversions</div><div className="text-sm font-bold text-[#0f1d2a] tabular-nums">{d.conv}</div></div>
                   <div><div className="text-[9px] uppercase tracking-wider text-[#6b7280] font-semibold">Cost / Conv.</div><div className="text-sm font-bold text-[#0f1d2a] tabular-nums">{d.cpa > 0 ? fmt.currency(d.cpa) : '—'}</div></div>
